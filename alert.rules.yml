@@ -1,0 +1,24 @@
+groups:
+  - name: demo-app-alerts
+    rules:
+      - alert: DemoAppHighCPU
+        expr: demo_app_cpu_usage_percent > 70
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Demo app CPU usage is high"
+          description: "CPU usage is {{ $value | printf \"%.2f\" }}% which is above 70%."
+
+      - alert: DemoAppUnhealthy
+        expr: |
+          (demo_app_health_status == 0)
+          or (absent(demo_app_health_status) == 1)
+          or (up{job="demo_app"} == 0)
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Demo app is reporting unhealthy status"
+          description: "Demo app health status gauge has dropped to 0 or the service is unreachable."
+

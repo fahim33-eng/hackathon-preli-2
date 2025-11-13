@@ -1,0 +1,44 @@
+2025-11-13T21:52:24+06:00 | INFO | No active alerts
+2025-11-13T21:52:39+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 93.30% which is above 70%.
+2025-11-13T21:52:39+06:00 | ALERT | DemoAppUnhealthy | severity=critical | state=pending | starts_at=n/a | summary=Demo app is reporting unhealthy status | description=Demo app health status gauge has dropped to 0 or the service is unreachable.
+2025-11-13T21:52:54+06:00 | INFO | No active alerts
+2025-11-13T21:53:09+06:00 | INFO | No active alerts
+2025-11-13T21:53:24+06:00 | INFO | No active alerts
+2025-11-13T21:53:39+06:00 | INFO | No active alerts
+2025-11-13T21:53:54+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 79.00% which is above 70%.
+2025-11-13T21:54:09+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 91.69% which is above 70%.
+2025-11-13T21:54:09+06:00 | ALERT | DemoAppUnhealthy | severity=critical | state=pending | starts_at=n/a | summary=Demo app is reporting unhealthy status | description=Demo app health status gauge has dropped to 0 or the service is unreachable.
+2025-11-13T21:54:24+06:00 | INFO | No active alerts
+2025-11-13T21:54:39+06:00 | INFO | No active alerts
+2025-11-13T21:54:54+06:00 | INFO | No active alerts
+2025-11-13T21:55:10+06:00 | INFO | No active alerts
+2025-11-13T21:55:25+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 79.69% which is above 70%.
+2025-11-13T21:55:40+06:00 | INFO | No active alerts
+2025-11-13T21:55:55+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 85.77% which is above 70%.
+2025-11-13T21:56:10+06:00 | INFO | No active alerts
+2025-11-13T21:56:25+06:00 | INFO | No active alerts
+2025-11-13T21:56:40+06:00 | INFO | No active alerts
+2025-11-13T21:56:55+06:00 | INFO | No active alerts
+2025-11-13T21:57:10+06:00 | INFO | No active alerts
+2025-11-13T21:57:25+06:00 | INFO | No active alerts
+2025-11-13T21:57:40+06:00 | INFO | No active alerts
+2025-11-13T21:57:55+06:00 | INFO | No active alerts
+2025-11-13T21:58:10+06:00 | INFO | No active alerts
+2025-11-13T21:58:25+06:00 | INFO | No active alerts
+2025-11-13T21:58:40+06:00 | INFO | No active alerts
+2025-11-13T21:58:56+06:00 | INFO | No active alerts
+2025-11-13T21:59:11+06:00 | INFO | No active alerts
+2025-11-13T21:59:26+06:00 | INFO | No active alerts
+2025-11-13T21:59:41+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 84.88% which is above 70%.
+2025-11-13T21:59:56+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 82.02% which is above 70%.
+2025-11-13T22:00:11+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 87.83% which is above 70%.
+2025-11-13T22:00:26+06:00 | ALERT | DemoAppHighCPU | severity=warning | state=pending | starts_at=n/a | summary=Demo app CPU usage is high | description=CPU usage is 91.46% which is above 70%.
+2025-11-13T22:00:26+06:00 | ALERT | DemoAppUnhealthy | severity=critical | state=pending | starts_at=n/a | summary=Demo app is reporting unhealthy status | description=Demo app health status gauge has dropped to 0 or the service is unreachable.
+2025-11-13T22:00:41+06:00 | INFO | No active alerts
+2025-11-13T22:00:56+06:00 | INFO | No active alerts
+2025-11-13T22:01:11+06:00 | INFO | No active alerts
+2025-11-13T22:01:26+06:00 | INFO | No active alerts
+2025-11-13T22:01:41+06:00 | INFO | No active alerts
+2025-11-13T22:02:09+06:00 | ERROR | Failed to decode JSON from http://localhost:9090: Expecting value: line 1 column 1 (char 0)
+2025-11-13T22:21:09+06:00 | ERROR | Failed to decode JSON from http://localhost:9090: Expecting value: line 1 column 1 (char 0)
+2025-11-13T22:25:06+06:00 | ERROR | Failed to decode JSON from http://localhost:9090: Expecting value: line 1 column 1 (char 0)
